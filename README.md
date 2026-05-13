@@ -1,11 +1,11 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  # Exécuter le prompt texte (Copy)
 
-  <h1>Built with AI Studio</h2>
+  This is a code bundle for Exécuter le prompt texte (Copy). The original project is available at https://www.figma.com/design/ov3IG1jGjHXux7qVpANs7B/Ex%C3%A9cuter-le-prompt-texte--Copy-.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+  ## Running the code
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  Run `npm i` to install the dependencies.
 
-</div>
+  Run `npm run dev` to start the development server.
+  

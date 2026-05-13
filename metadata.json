@@ -1,0 +1,6 @@
+{
+  "name": "Folder Creator",
+  "description": "Une application simple qui crée un dossier avec un fichier README.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
